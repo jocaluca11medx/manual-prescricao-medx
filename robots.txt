@@ -1,0 +1,8 @@
+# MEDx Residência — www.medxresidencia.com.br
+# Permite indexação total
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.medxresidencia.com.br/sitemap.xml
